@@ -1,0 +1,6 @@
+2024-01-10
+Mlijeko, 3, 1.00
+Tjestenina, 2, 1.35
+Banane, 6, 0.30
+Maslac, 1, 2.80
+Cokolada, 3, 1.50
