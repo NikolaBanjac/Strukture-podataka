@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\banja\\Desktop\\Strukture podataka\\Vjezba1\\Str_pod_vj9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CE8633-274E-47A3-9150-D4E3B5CBFA3B}|Str_pod_vj9\\Str_pod_vj9.vcxproj|C:\\Users\\banja\\Desktop\\Strukture podataka\\Vjezba1\\Str_pod_vj9\\Str_pod_vj9\\zadatak9.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E3CE8633-274E-47A3-9150-D4E3B5CBFA3B}|Str_pod_vj9\\Str_pod_vj9.vcxproj|solutionrelative:Str_pod_vj9\\zadatak9.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zadatak9.c",
+              "DocumentMoniker": "C:\\Users\\banja\\Desktop\\Strukture podataka\\Vjezba1\\Str_pod_vj9\\Str_pod_vj9\\zadatak9.c",
+              "RelativeDocumentMoniker": "Str_pod_vj9\\zadatak9.c",
+              "ToolTip": "C:\\Users\\banja\\Desktop\\Strukture podataka\\Vjezba1\\Str_pod_vj9\\Str_pod_vj9\\zadatak9.c",
+              "RelativeToolTip": "Str_pod_vj9\\zadatak9.c",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAGIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-22T19:19:55.61Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

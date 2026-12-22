@@ -1,0 +1,2 @@
+Inorder nakon insert: 89 79 50 47 41 38 28 24 16 16 
+Inorder nakon replace: 0 139 0 218 387 28 0 98 0 16 
